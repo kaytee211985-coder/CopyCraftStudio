@@ -1,0 +1,1 @@
+document.querySelector('.menu-toggle')?.addEventListener('click',function(){const nav=document.querySelector('#nav');const open=nav.classList.toggle('open');this.setAttribute('aria-expanded',String(open));});document.querySelectorAll('footer small').forEach(el=>{el.innerHTML=el.innerHTML.replace('<span id="year"></span>',new Date().getFullYear());});
