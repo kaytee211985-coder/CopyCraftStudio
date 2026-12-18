@@ -1,7 +1,7 @@
-COPYCRAFT STUDIO — GITHUB PAGES WEBSITE
+COPYCRAFT STUDIO — WEBSITE REPOSITORY
 
-Files:
-- index.html (home)
+The website files are in the root of this repository:
+- index.html (home page)
 - services.html
 - about.html
 - portfolio.html
@@ -10,22 +10,19 @@ Files:
 - script.js
 
 PUBLISH WITH GITHUB PAGES (Android):
-1. Open https://github.com/new in Chrome and sign in.
-2. Repository name: copycraft-studio
-3. Set visibility to Public. Check "Add a README file" if shown, then create repository.
-4. In the new repository choose Add file > Upload files.
-5. Upload all seven website files from this ZIP (open/extract the ZIP first in your Android Files app).
-6. Commit the upload to the main branch.
-7. Open repository Settings > Pages.
-8. Under "Build and deployment", choose "Deploy from a branch".
-9. Select branch "main" and folder "/ (root)", then Save.
-10. Wait a few minutes. The live address will be:
-    https://YOUR-GITHUB-USERNAME.github.io/copycraft-studio/
+1. Open https://github.com/kaytee211985-coder/CopyCraftStudio/settings/pages
+2. Under "Build and deployment", set Source to "Deploy from a branch".
+3. Select branch "main" and folder "/ (root)".
+4. Tap Save.
+5. Wait for GitHub Pages to build and publish the site.
+
+Expected website address:
+https://kaytee211985-coder.github.io/CopyCraftStudio/
 
 BEFORE PROMOTING:
 - Replace the general Fiverr link in contact.html with your exact seller profile URL.
-- The contact form is intentionally a non-submitting placeholder. It currently directs visitors to Fiverr instead. To receive form submissions, connect a form service and configure it with your email.
-- Portfolio samples are explicitly marked as concept samples, not client work.
+- The contact form is a non-submitting placeholder. It currently displays a notice directing visitors to Fiverr. Connect a form service and configure your receiving email before relying on form submissions.
+- Portfolio samples are clearly labeled concept samples, not client work.
 - No client results, testimonials, or credentials are fabricated.
 
 To edit text, open the relevant .html file in GitHub and use the pencil/edit option. Commit changes to publish.
