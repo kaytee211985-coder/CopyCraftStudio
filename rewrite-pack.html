@@ -87,7 +87,7 @@
     <h2>Send the links. We do the words.</h2>
     <div class="steps">
       <article><span class="number">01</span><h3>Send your links</h3><p>Fill in the short intake below: your store URL, the 5 product links, and the tone you want. About five minutes. No payment details on this page.</p></article>
-      <article><span class="number">02</span><h3>Pay the invoice</h3><p>We'll email you a Found invoice for $149, payable by bank transfer or card. Work starts once payment clears.</p></article>
+      <article><span class="number">02</span><h3>Pay the invoice</h3><p>We'll email you a PayPal invoice for $149, payable by card or PayPal. Work starts after payment clears.</p></article>
       <article><span class="number">03</span><h3>Paste and publish</h3><p>Your rewrites arrive in a paste-ready doc in 3–5 business days from when we have your links and payment has cleared. Review, request one round of tweaks if you want them, then put the new pages live.</p></article>
     </div>
   </section>
@@ -157,7 +157,7 @@
     <h2>Before you ask</h2>
     <details><summary>What do you need from me?</summary><p>Your store URL, links to 5 products, and a few notes on tone and customers. That's it.</p></details>
     <details><summary>How fast?</summary><p>3–5 business days from when we have your links and payment has cleared.</p></details>
-    <details><summary>How does payment work?</summary><p>Send the intake first. We'll email you a Found invoice for $149, payable by bank transfer or card. This page never asks for card or bank details, and work starts once payment clears.</p></details>
+    <details><summary>How does payment work?</summary><p>Send the intake first. We'll email you a PayPal invoice for $149, payable by card or PayPal. This page never asks for card or bank details, and work starts after payment clears.</p></details>
     <details><summary>What if I don't like the style?</summary><p>One revision round is included. Tell us what feels off and we'll adjust the tone.</p></details>
     <details><summary>Can you do more than 5?</summary><p>Yes — start with 5. If they work for you, we'll quote the rest of the catalog, email sequences, or full website copy.</p></details>
     <details><summary>Do we need a call?</summary><p>No. The intake covers it. If something's unclear, we'll email.</p></details>
@@ -169,8 +169,8 @@
         <p class="eyebrow">START HERE</p>
         <h2>Make your words work.</h2>
         <p>5 product pages, rewritten to connect and convert. $149, one revision round, no call required.</p>
-        <p>Send this intake and we'll email you a Found invoice for $149 — bank transfer or card. Work starts after payment clears, and your 3–5 business day clock runs from there, once we have your links.</p>
-        <p><strong>Never put card, bank, or password details in this form.</strong> Payment only happens through the invoice we send you.</p>
+        <p>Send this intake and we'll email you a PayPal invoice for $149, payable by card or PayPal. Work starts after payment clears, and your 3–5 business day clock runs from there, once we have your links.</p>
+        <p><strong>Never put card, bank, or password details in this form.</strong> Payment only happens through the PayPal invoice we send you.</p>
       </div>
       <form class="contact-card" id="intake-form">
         <label for="name">Your name</label>
@@ -231,7 +231,7 @@
       "Who buys from me: " + v('customers'),
       "Never say: " + v('notes'),
       "",
-      "Please send me the $149 Found invoice. I understand work starts after payment clears."
+      "Please send me the $149 PayPal invoice by email. I understand work starts after payment clears."
     ].join("\n");
     status.textContent = "Opening your email app — just press send.";
     window.location.href = "mailto:" + INTAKE_EMAIL +
