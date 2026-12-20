@@ -204,16 +204,14 @@
 </footer>
 <script src="script.js"></script>
 <script>
-  // SETUP (one line, before publishing): put the public intake email here.
-  // This address will be visible in the page source, so use an address
-  // you're happy to receive client mail (and some spam) at — ideally a
-  // business address, not a personal one.
-  var INTAKE_EMAIL = "YOUR_INTAKE_EMAIL_HERE";
+  // Intake email chosen by the site owner. This address is visible in
+  // the page source.
+  var INTAKE_EMAIL = "kaytee211985@gmail.com";
 
   document.getElementById('intake-form').addEventListener('submit', function (e) {
     e.preventDefault();
     var status = document.getElementById('form-status');
-    if (!INTAKE_EMAIL || INTAKE_EMAIL === "YOUR_INTAKE_EMAIL_HERE") {
+    if (!INTAKE_EMAIL) {
       status.textContent = "Intake email isn't set up yet — please check back shortly.";
       return;
     }
@@ -236,7 +234,7 @@
       "Please send me the $149 Found invoice. I understand work starts after payment clears."
     ].join("\n");
     status.textContent = "Opening your email app — just press send.";
-    window.location.href = "mailto:" + encodeURIComponent(INTAKE_EMAIL) +
+    window.location.href = "mailto:" + INTAKE_EMAIL +
       "?subject=" + encodeURIComponent(subject) +
       "&body=" + encodeURIComponent(body);
   });
